@@ -8,7 +8,8 @@
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body { background: #0a0a0a; }
-  body {
+  .page {
+    background: #0a0a0a;
     min-height: 100vh;
     font-family: 'Helvetica Neue', Arial, sans-serif;
     color: #fff;
@@ -55,18 +56,22 @@
     height: 100%; width: 0%; background: #fff; border-radius: 3px;
     transition: width linear;
   }
+
   .hero-content {
     position: absolute; top: 32%; left: 0; right: 0; bottom: 0;
     padding: 0 28px 24px; z-index: 5;
     display: flex; flex-direction: column; justify-content: flex-end;
   }
+
   .logo-wrap { margin-bottom: 20px; }
   .logo-wrap img { height: 76px; width: auto; }
+
   .product-title {
     font-size: 60px; font-weight: 900;
     line-height: 0.96; letter-spacing: -2.2px;
     margin-bottom: 24px;
   }
+
   .size-row {
     display: flex; align-items: center; gap: 10px;
     margin-bottom: 26px; flex-wrap: wrap;
@@ -85,11 +90,13 @@
   }
   .size-btn:hover { border-color: rgba(255,255,255,0.7); color: #fff; }
   .size-btn.selected { background: #fff; color: #000; border-color: #fff; font-weight: 900; }
+
   .price {
     font-size: 92px; font-weight: 900;
     letter-spacing: -4px; line-height: 1;
     margin-bottom: 20px;
   }
+
   .shipping-pill {
     display: inline-flex; align-items: center; gap: 14px;
     background: rgba(106,255,142,0.14);
@@ -108,6 +115,7 @@
     100% { box-shadow: 0 0 0 0 rgba(106,255,142,0); }
   }
   .shipping-text { font-size: 26px; font-weight: 800; color: #6aff8e; letter-spacing: 0.4px; }
+
   .buy-btn {
     display: block; width: 100%;
     padding: 34px;
@@ -121,9 +129,16 @@
     margin-bottom: 20px;
   }
   .buy-btn:hover { background: #e8e8e8; transform: translateY(-2px); }
-  .payment-row { display: flex; justify-content: center; gap: 22px; }
+
+  .payment-row {
+    display: flex; justify-content: center; gap: 22px;
+  }
   .payment-icon { font-size: 15px; color: rgba(255,255,255,0.3); }
-  .details-section { background: #0a0a0a; padding: 44px 26px 76px; }
+
+  .details-section {
+    background: #0a0a0a;
+    padding: 44px 26px 76px;
+  }
   .detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
   .detail-card {
     background: rgba(255,255,255,0.05);
@@ -136,7 +151,12 @@
     line-height: 1.05;
   }
   .detail-value { font-size: 19px; color: rgba(255,255,255,0.55); line-height: 1.5; font-weight: 400; }
-  .podium-icon { display: block; width: 60px; opacity: 0.3; margin: 44px auto 0; }
+
+  .podium-icon {
+    display: block; width: 60px; opacity: 0.3;
+    margin: 44px auto 0;
+  }
+
   @media (min-width: 680px) {
     .hero-overlay {
       background:
@@ -159,80 +179,82 @@
 </head>
 <body>
 
-<section class="hero">
-  <img class="hero-img active" id="img0"
-    src="https://res.cloudinary.com/dvimfzimi/image/upload/v1781871390/ChatGPT_Image_Jun_19_2026_12_58_11_PM_ktgz06.png"
-    alt="Clumsy Snow Washed Oversized Tee front">
-  <img class="hero-img" id="img1"
-    src="https://res.cloudinary.com/dvimfzimi/image/upload/v1781871390/ChatGPT_Image_Jun_19_2026_01_05_51_PM_y5idcd.png"
-    alt="Clumsy Snow Washed Oversized Tee back">
+<div class="page">
+  <section class="hero">
+    <img class="hero-img active" id="img0"
+      src="https://res.cloudinary.com/dvimfzimi/image/upload/v1781871390/ChatGPT_Image_Jun_19_2026_12_58_11_PM_ktgz06.png"
+      alt="Clumsy Snow Washed Oversized Tee front">
+    <img class="hero-img" id="img1"
+      src="https://res.cloudinary.com/dvimfzimi/image/upload/v1781871390/ChatGPT_Image_Jun_19_2026_01_05_51_PM_y5idcd.png"
+      alt="Clumsy Snow Washed Oversized Tee back">
 
-  <div class="hero-overlay"></div>
-  <div class="badge">Limited Drop</div>
-  <div class="dot-row">
-    <div class="dot-indicator" onclick="goTo(0)"><div class="dot-fill" id="fill0"></div></div>
-    <div class="dot-indicator" onclick="goTo(1)"><div class="dot-fill" id="fill1"></div></div>
-  </div>
-
-  <div class="hero-content">
-    <div class="logo-wrap">
-      <img src="https://res.cloudinary.com/dvimfzimi/image/upload/v1781812237/Typowritting-_white_c9meh4.png" alt="Clumsy">
+    <div class="hero-overlay"></div>
+    <div class="badge">Limited Drop</div>
+    <div class="dot-row">
+      <div class="dot-indicator" onclick="goTo(0)"><div class="dot-fill" id="fill0"></div></div>
+      <div class="dot-indicator" onclick="goTo(1)"><div class="dot-fill" id="fill1"></div></div>
     </div>
 
-    <h1 class="product-title">Snow Washed<br>Oversized Tee</h1>
+    <div class="hero-content">
+      <div class="logo-wrap">
+        <img src="https://res.cloudinary.com/dvimfzimi/image/upload/v1781812237/Typowritting-_white_c9meh4.png" alt="Clumsy">
+      </div>
 
-    <div class="size-row">
-      <span class="size-label">Size</span>
-      <button class="size-btn" data-size="S" onclick="selectSize(this)">S</button>
-      <button class="size-btn" data-size="M" onclick="selectSize(this)">M</button>
-      <button class="size-btn selected" data-size="L" onclick="selectSize(this)">L</button>
-      <button class="size-btn" data-size="XL" onclick="selectSize(this)">XL</button>
-      <button class="size-btn" data-size="2XL" onclick="selectSize(this)">2XL</button>
-      <button class="size-btn" data-size="3XL" onclick="selectSize(this)">3XL</button>
-    </div>
+      <h1 class="product-title">Snow Washed<br>Oversized Tee</h1>
 
-    <div class="price">€47.00</div>
+      <div class="size-row">
+        <span class="size-label">Size</span>
+        <button class="size-btn" data-size="S" onclick="selectSize(this)">S</button>
+        <button class="size-btn" data-size="M" onclick="selectSize(this)">M</button>
+        <button class="size-btn selected" data-size="L" onclick="selectSize(this)">L</button>
+        <button class="size-btn" data-size="XL" onclick="selectSize(this)">XL</button>
+        <button class="size-btn" data-size="2XL" onclick="selectSize(this)">2XL</button>
+        <button class="size-btn" data-size="3XL" onclick="selectSize(this)">3XL</button>
+      </div>
 
-    <div class="shipping-pill">
-      <span class="green-dot"></span>
-      <span class="shipping-text">Free shipping included</span>
-    </div>
+      <div class="price">€47.00</div>
 
-    <a class="buy-btn" id="buyBtn" href="https://buy.stripe.com/8x2bJ1eeYfEi9VC9rfbbG1j" target="_blank" rel="noopener">
-      Buy now
-    </a>
+      <div class="shipping-pill">
+        <span class="green-dot"></span>
+        <span class="shipping-text">Free shipping included</span>
+      </div>
 
-    <div class="payment-row">
-      <span class="payment-icon">✓ Visa</span>
-      <span class="payment-icon">✓ Mastercard</span>
-      <span class="payment-icon">✓ Apple Pay</span>
-      <span class="payment-icon">✓ Google Pay</span>
-    </div>
-  </div>
-</section>
+      <a class="buy-btn" id="buyBtn" href="https://buy.stripe.com/8x2bJ1eeYfEi9VC9rfbbG1j" target="_blank" rel="noopener">
+        Buy now
+      </a>
 
-<section class="details-section">
-  <div class="detail-grid">
-    <div class="detail-card">
-      <p class="detail-label">Material</p>
-      <p class="detail-value">Premium washed cotton, soft hand feel</p>
+      <div class="payment-row">
+        <span class="payment-icon">✓ Visa</span>
+        <span class="payment-icon">✓ Mastercard</span>
+        <span class="payment-icon">✓ Apple Pay</span>
+        <span class="payment-icon">✓ Google Pay</span>
+      </div>
     </div>
-    <div class="detail-card">
-      <p class="detail-label">Fit</p>
-      <p class="detail-value">Unisex oversize, dropped shoulder</p>
+  </section>
+
+  <section class="details-section">
+    <div class="detail-grid">
+      <div class="detail-card">
+        <p class="detail-label">Material</p>
+        <p class="detail-value">Premium washed cotton, soft hand feel</p>
+      </div>
+      <div class="detail-card">
+        <p class="detail-label">Fit</p>
+        <p class="detail-value">Unisex oversize, dropped shoulder</p>
+      </div>
+      <div class="detail-card">
+        <p class="detail-label">Finish</p>
+        <p class="detail-value">Snow washed for a vintage worn-in look</p>
+      </div>
+      <div class="detail-card">
+        <p class="detail-label">Run</p>
+        <p class="detail-value">Limited, once it's gone it's gone</p>
+      </div>
     </div>
-    <div class="detail-card">
-      <p class="detail-label">Finish</p>
-      <p class="detail-value">Snow washed for a vintage worn-in look</p>
-    </div>
-    <div class="detail-card">
-      <p class="detail-label">Run</p>
-      <p class="detail-value">Limited, once it's gone it's gone</p>
-    </div>
-  </div>
-  <img class="podium-icon"
-    src="https://res.cloudinary.com/dvimfzimi/image/upload/v1781812238/Podium-white_vdgsch.png" alt="">
-</section>
+    <img class="podium-icon"
+      src="https://res.cloudinary.com/dvimfzimi/image/upload/v1781812238/Podium-white_vdgsch.png" alt="">
+  </section>
+</div>
 
 <script>
   var DURATION = 10000;
@@ -248,12 +270,9 @@
   };
 
   function goTo(idx) { clearInterval(timer); showSlide(idx); startTimer(); }
-
   function showSlide(idx) {
-    var imgs = document.querySelectorAll('.hero-img');
-    var fills = document.querySelectorAll('.dot-fill');
-    imgs.forEach(function(el, i) { el.classList.toggle('active', i === idx); });
-    fills.forEach(function(f) { f.style.transition = 'none'; f.style.width = '0%'; });
+    document.querySelectorAll('.hero-img').forEach(function(el, i) { el.classList.toggle('active', i === idx); });
+    document.querySelectorAll('.dot-fill').forEach(function(f) { f.style.transition = 'none'; f.style.width = '0%'; });
     current = idx;
     requestAnimationFrame(function() {
       requestAnimationFrame(function() {
@@ -263,11 +282,9 @@
       });
     });
   }
-
   function startTimer() {
     timer = setInterval(function() {
-      var total = document.querySelectorAll('.hero-img').length;
-      goTo((current + 1) % total);
+      goTo((current + 1) % document.querySelectorAll('.hero-img').length);
     }, DURATION);
   }
 

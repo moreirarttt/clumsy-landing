@@ -31,25 +31,25 @@
     background: linear-gradient(to bottom,
       rgba(0,0,0,0.0) 0%,
       rgba(0,0,0,0.0) 8%,
-      rgba(0,0,0,0.42) 28%,
-      rgba(0,0,0,0.93) 54%,
-      rgba(0,0,0,1) 100%);
+      rgba(0,0,0,0.32) 28%,
+      rgba(0,0,0,0.83) 54%,
+      rgba(0,0,0,0.9) 100%);
     z-index: 1;
   }
   .badge {
     position: absolute; top: 22px; left: 22px; z-index: 10;
     background: rgba(255,255,255,0.13);
     border: 1.5px solid rgba(255,255,255,0.4);
-    color: #fff; font-size: 15px; font-weight: 900;
-    letter-spacing: 2.5px; text-transform: uppercase;
-    padding: 11px 20px; border-radius: 7px;
+    color: #fff; font-size: 13px; font-weight: 900;
+    letter-spacing: 2px; text-transform: uppercase;
+    padding: 9px 16px; border-radius: 6px;
   }
   .dot-row {
     position: absolute; top: 26px; right: 22px; z-index: 10;
     display: flex; flex-direction: column; gap: 7px;
   }
   .dot-indicator {
-    width: 44px; height: 5px; border-radius: 3px;
+    width: 40px; height: 5px; border-radius: 3px;
     background: rgba(255,255,255,0.2); overflow: hidden; cursor: pointer;
   }
   .dot-fill {
@@ -58,63 +58,63 @@
   }
 
   .hero-content {
-    position: absolute; top: 26%; left: 0; right: 0; bottom: 0;
-    padding: 0 24px 22px; z-index: 5;
+    position: absolute; top: 28%; left: 0; right: 0; bottom: 0;
+    padding: 0 22px 22px; z-index: 5;
     display: flex; flex-direction: column; justify-content: flex-end;
   }
 
-  .logo-wrap { margin-bottom: 14px; }
-  .logo-wrap img { height: 56px; width: auto; }
+  .logo-wrap { margin-bottom: 10px; }
+  .logo-wrap img { height: 38px; width: auto; }
 
   .product-title {
-    font-size: 46px; font-weight: 900;
-    line-height: 1.0; letter-spacing: -1.5px;
-    margin-bottom: 18px;
+    font-size: 33px; font-weight: 900;
+    line-height: 1.02; letter-spacing: -1px;
+    margin-bottom: 14px;
   }
 
   .size-row {
-    display: flex; align-items: center; gap: 8px;
-    margin-bottom: 20px; flex-wrap: wrap;
+    display: flex; align-items: center; gap: 6px;
+    margin-bottom: 16px; flex-wrap: wrap;
   }
   .size-label {
-    font-size: 15px; letter-spacing: 1.5px; text-transform: uppercase;
+    font-size: 12px; letter-spacing: 1px; text-transform: uppercase;
     color: rgba(255,255,255,0.55); font-weight: 800;
   }
   .size-btn {
-    min-width: 52px; height: 50px; padding: 0 11px;
-    border-radius: 9px; cursor: pointer;
+    min-width: 40px; height: 38px; padding: 0 8px;
+    border-radius: 8px; cursor: pointer;
     border: 1.5px solid rgba(255,255,255,0.25);
     background: rgba(0,0,0,0.45);
     color: rgba(255,255,255,0.7);
-    font-size: 17px; font-weight: 600; transition: all 0.15s;
+    font-size: 13px; font-weight: 600; transition: all 0.15s;
   }
   .size-btn:hover { border-color: rgba(255,255,255,0.7); color: #fff; }
   .size-btn.selected { background: #fff; color: #000; border-color: #fff; font-weight: 900; }
 
   .price {
-    font-size: 62px; font-weight: 900;
-    letter-spacing: -2.5px; line-height: 1;
-    margin-bottom: 16px;
+    font-size: 44px; font-weight: 900;
+    letter-spacing: -1.8px; line-height: 1;
+    margin-bottom: 12px;
   }
 
   .shipping-pill {
-    display: inline-flex; align-items: center; gap: 10px;
+    display: inline-flex; align-items: center; gap: 9px;
     background: rgba(106,255,142,0.14);
     border: 1.5px solid rgba(106,255,142,0.6);
-    padding: 12px 20px; border-radius: 30px;
-    margin-bottom: 18px; width: fit-content;
+    padding: 11px 18px; border-radius: 28px;
+    margin-bottom: 16px; width: fit-content;
   }
   .green-dot {
-    width: 11px; height: 11px; border-radius: 50%; background: #6aff8e; flex-shrink: 0;
+    width: 10px; height: 10px; border-radius: 50%; background: #6aff8e; flex-shrink: 0;
     box-shadow: 0 0 0 0 rgba(106,255,142,0.7);
     animation: beep 1.4s infinite;
   }
   @keyframes beep {
     0% { box-shadow: 0 0 0 0 rgba(106,255,142,0.7); }
-    70% { box-shadow: 0 0 0 10px rgba(106,255,142,0); }
+    70% { box-shadow: 0 0 0 9px rgba(106,255,142,0); }
     100% { box-shadow: 0 0 0 0 rgba(106,255,142,0); }
   }
-  .shipping-text { font-size: 17px; font-weight: 800; color: #6aff8e; letter-spacing: 0.3px; }
+  .shipping-text { font-size: 16px; font-weight: 800; color: #6aff8e; letter-spacing: 0.3px; }
 
   .buy-btn {
     display: block; width: 100%;
